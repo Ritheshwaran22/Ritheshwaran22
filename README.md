@@ -7,7 +7,7 @@ I build Python applications that decide which evidence to send to a language mod
 
 I'm open to **internships and entry-level roles in AI engineering and Python backend development**.
 
-[View my portfolio](https://ritheshwaran.vercel.app) · [Get in touch](https://ritheshwaran.vercel.app/#contact)
+[Portfolio](https://ritheshwaran.vercel.app) · [LinkedIn](https://www.linkedin.com/in/ritheshwaran/) · [ritheshwaran22@gmail.com](mailto:ritheshwaran22@gmail.com)
 
 ## Selected projects
 
@@ -30,3 +30,23 @@ I built an asynchronous pipeline for contracts and offer letters. An S3 upload t
 ## More work
 
 [Speculative decoding with PyTorch on an 8 GB laptop](https://github.com/Ritheshwaran22/Speculation-Decoding) · [Portfolio with a RAG assistant](https://github.com/Ritheshwaran22/Portfolio)
+
+## Technical skills
+
+| Area | Tools and methods |
+| --- | --- |
+| Languages | Python, SQL, TypeScript |
+| LLM applications | RAG, LangGraph, MCP, embeddings, vector search, LLM evaluation |
+| Machine learning | PyTorch, scikit-learn, Sentence Transformers, cross-encoders |
+| Backend and data | FastAPI, Pydantic, PostgreSQL, DynamoDB |
+| Cloud and testing | AWS Lambda, Amazon S3, Docker, GitHub Actions, Pytest |
+
+## Achievements
+
+- **Published patent application (2025)** — Co-inventor of a gesture-controlled mouse interface for people with physical disabilities. Indian patent application `202541055330 A`.
+- **Academic distinction** — Ranked in the top three for four consecutive semesters (3–6) and earned 85% overall in my Computer Science and Engineering diploma at Don Bosco Polytechnic College.
+
+## Certifications
+
+- **IBM SkillsBuild (2026)** — Retrieval-Augmented Generation (RAG), Generative AI Foundations, Neural Networks and Deep Learning
+- **Infosys Springboard (2026)** — Machine Learning with TensorFlow, Prompt Engineering
